@@ -6,25 +6,25 @@ cask "episodes" do
     end
   end
 
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "548266bae0414f29f612cfe606695d53c1ffdbdbb04aa53fd479597cf29cdde6"
+      sha256 "e463cdcb12dda2b7bf1b6496ecbb7319cecff463f1a35a1825542ed2d54fed9a"
       url "https://github.com/nodelogicau/episodes-cli/releases/download/v#{version}/episodes_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5d7bf39eb04564d4be99160596defaf014d2d1713fda10e96e8487a91534be1e"
+      sha256 "058e120d8cae0742c25cfae84c13220d2aa5e25e8d1ef3ddf83ce5f11cd03c34"
       url "https://github.com/nodelogicau/episodes-cli/releases/download/v#{version}/episodes_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d28620e694c63e16738205f5fa842a93f90f1932aed86e986d7318f40f6982a4"
+      sha256 "78ea44eaac789854643c1916ed002833239c40e83aa1688e948565930a96a7ea"
       url "https://github.com/nodelogicau/episodes-cli/releases/download/v#{version}/episodes_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e789c81e5dadc1a028b40c2ad1f33bf34f9831e9435a7ab96b2648b6cf5de893"
+      sha256 "7da1fd28055e11393ef0ba29327d3a90790ba4b45d00edb06e1948a4abbe125f"
       url "https://github.com/nodelogicau/episodes-cli/releases/download/v#{version}/episodes_#{version}_linux_amd64.tar.gz"
     end
   end
