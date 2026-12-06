@@ -6,25 +6,25 @@ cask "intentions" do
     end
   end
 
-  version "0.18.0"
+  version "0.19.0"
 
   on_macos do
     on_arm do
-      sha256 "0ceefbecae8cf8e5a804bf44252f0d2a7e85913f347faac72ed0d56c2145abfc"
+      sha256 "fc9fd39b9d39ea7f8104f34fe722733dd12c933cee3a7885048310ec58b9970e"
       url "https://github.com/nodelogicau/intentions-cli/releases/download/v#{version}/intentions_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e7f0a7eed50a52112b4de48a866e3e0c2e7da909438efda069495d405c535f68"
+      sha256 "b0fee36c02ffd979561c307f9a79471fc5ea5a2c0c4603eee0df93e168d0c303"
       url "https://github.com/nodelogicau/intentions-cli/releases/download/v#{version}/intentions_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "396969e6c55d03248ff897a2fac7ec9bfdfabdcd4ca30eedc304c5536cddbba1"
+      sha256 "ecdd994b70a9a82b079d9e57050e9f3b29f0870544d09d0822de43bd69503398"
       url "https://github.com/nodelogicau/intentions-cli/releases/download/v#{version}/intentions_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "337c15f389d0c5d1320a8c1c2443b2b41d649ce059dd758da8bede1fec0cb378"
+      sha256 "33234eecd39bae63069bb3517ffa012d2dbcb19a3001525ced9231ad1b2307de"
       url "https://github.com/nodelogicau/intentions-cli/releases/download/v#{version}/intentions_#{version}_linux_amd64.tar.gz"
     end
   end
