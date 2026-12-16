@@ -6,25 +6,25 @@ cask "particulars" do
     end
   end
 
-  version "0.25.0"
+  version "0.26.0"
 
   on_macos do
     on_arm do
-      sha256 "4e5c0ad4904a27ed2f23fbd1f12b499f2191848487aae194aefff4e2f034b195"
+      sha256 "66bcf8040402071d582855211768dfe0cc0e719a8c405d7e411f4d466616abb7"
       url "https://github.com/nodelogicau/particulars-cli/releases/download/v#{version}/particulars_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a8ca80a1cf9b06c103c1b801fbd6c8a8a446f096a814c5f2aa695741b9c11dce"
+      sha256 "ff90990c8534659d55519737a7c0d95ef8304f050b0f5d3572404e6e556509de"
       url "https://github.com/nodelogicau/particulars-cli/releases/download/v#{version}/particulars_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d47ad04598d0d6b76e3123363bf11bacc4601fcf352d64669fb72955ca8e8f06"
+      sha256 "db0e0dbb664e512067c5622a20fb0616f5392cb154a2cd98af9955c12906e0c5"
       url "https://github.com/nodelogicau/particulars-cli/releases/download/v#{version}/particulars_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "55f9b03c374a07d1288341283706daae2e7db0b8f3b373eefee672fb5c16de06"
+      sha256 "17904ecaf67fa6c0d8da7e4a67fbea72a5d7a85c5c3f0a3b5407c856c1ece599"
       url "https://github.com/nodelogicau/particulars-cli/releases/download/v#{version}/particulars_#{version}_linux_amd64.tar.gz"
     end
   end
