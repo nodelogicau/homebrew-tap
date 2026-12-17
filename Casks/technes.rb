@@ -6,25 +6,25 @@ cask "technes" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "4aa1c5b0202202c5cefdd52b904a7d72afcda666b0bea89e07f30283cb56cca7"
+      sha256 "c79166b437a57f955e31c720fc431d04e79c13bc0ca18dc2b069ceaff3444538"
       url "https://github.com/nodelogicau/technes-cli/releases/download/v#{version}/technes_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0d94555c1f048e036b4461697d5ce21e17431397341bea03ea9ee31d7f969d26"
+      sha256 "ab726e2e938904c93d2f691e61a35f68ec25d54941ad6488244cf73f2fbb00ac"
       url "https://github.com/nodelogicau/technes-cli/releases/download/v#{version}/technes_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7d804ed14be4c75ac9df3b91e9577f1b5fca50cae33172d95fc60e68f0eadfa9"
+      sha256 "0fcfc65eb01f10d775463763ff43cfaacd055b181d9667de75c03dcb33ede723"
       url "https://github.com/nodelogicau/technes-cli/releases/download/v#{version}/technes_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0e609854416964e72db4d02047ce9081eabd166e1025a1c2dcfc59c16a984c21"
+      sha256 "3071ad3436f5b8eb8f1e401975264a8b36260088b4f9442dc09faab93e059444"
       url "https://github.com/nodelogicau/technes-cli/releases/download/v#{version}/technes_#{version}_linux_amd64.tar.gz"
     end
   end
